@@ -1,0 +1,51 @@
+﻿FormatVersion: 7
+Name: "Storyboard 1"
+Script: "Storyboard"
+Multithreaded: No
+Config:
+  RandomSeed:
+    Type: "System.Int32"
+    Value: "0"
+    DisplayName: "Random Seed"
+    BeginsGroup: "Common"
+Layers:
+  043677f72e0845da98077cd74890034a:
+    Name: "bg"
+    OsbLayer: Background
+    DiffSpecific: No
+    Visible: Yes
+  cb4651b93de543749bcb1fdb56120538:
+    Name: "plexus"
+    OsbLayer: Background
+    DiffSpecific: No
+    Visible: Yes
+  60d9344f9acf4e2da903732a620e74cf:
+    Name: "glow"
+    OsbLayer: Background
+    DiffSpecific: No
+    Visible: Yes
+  8bca98692fc44f91a676fb9b943e80bb:
+    Name: "ring"
+    OsbLayer: Background
+    DiffSpecific: No
+    Visible: Yes
+  dcc7c90688b14a118d4ae1566e79761c:
+    Name: "shape"
+    OsbLayer: Background
+    DiffSpecific: No
+    Visible: Yes
+  a1fe49982acb40d6a05574bf0c39084a:
+    Name: "halo"
+    OsbLayer: Background
+    DiffSpecific: No
+    Visible: Yes
+  405ee6ca0ad04831824c47c71842b094:
+    Name: "veil"
+    OsbLayer: Background
+    DiffSpecific: No
+    Visible: Yes
+  60684f5331c24a7595bc6784bac6aa18:
+    Name: "beat"
+    OsbLayer: Background
+    DiffSpecific: No
+    Visible: Yes
